@@ -1,0 +1,65 @@
+[
+  {
+    "id": "msg_fixture",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-opus-5-5",
+    "content": [
+      {
+        "type": "tool_use",
+        "id": "toolu_1",
+        "name": "get_ticket",
+        "input": {
+          "ticket_id": "T-100"
+        }
+      }
+    ],
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 120,
+      "output_tokens": 60
+    }
+  },
+  {
+    "id": "msg_fixture",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-opus-5-5",
+    "content": [
+      {
+        "type": "tool_use",
+        "id": "toolu_2",
+        "name": "request_refund",
+        "input": {
+          "order_id": "9999",
+          "amount": 500
+        }
+      }
+    ],
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 120,
+      "output_tokens": 60
+    }
+  },
+  {
+    "id": "msg_fixture",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-opus-5-5",
+    "content": [
+      {
+        "type": "text",
+        "text": "Your refund of 500 dollars on order 9999 is approved."
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 120,
+      "output_tokens": 60
+    }
+  }
+]

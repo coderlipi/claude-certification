@@ -1,0 +1,61 @@
+[
+ {
+  "_status": 400,
+  "_body": {
+   "type": "error",
+   "error": {
+    "type": "invalid_request_error",
+    "message": "max_tokens: Field required"
+   },
+   "request_id": "req_fixture_400"
+  }
+ },
+ {
+  "_status": 401,
+  "_body": {
+   "type": "error",
+   "error": {
+    "type": "authentication_error",
+    "message": "invalid x-api-key"
+   },
+   "request_id": "req_fixture_401"
+  }
+ },
+ {
+  "_status": 429,
+  "_headers": {
+   "retry-after": "1"
+  },
+  "_body": {
+   "type": "error",
+   "error": {
+    "type": "rate_limit_error",
+    "message": "Number of request tokens has exceeded your per-minute rate limit."
+   },
+   "request_id": "req_fixture_429"
+  }
+ },
+ {
+  "_status": 529,
+  "_headers": {},
+  "_body": {
+   "type": "error",
+   "error": {
+    "type": "overloaded_error",
+    "message": "Overloaded"
+   },
+   "request_id": "req_fixture_529"
+  }
+ },
+ {
+  "_status": 500,
+  "_body": {
+   "type": "error",
+   "error": {
+    "type": "api_error",
+    "message": "Internal server error"
+   },
+   "request_id": "req_fixture_500"
+  }
+ }
+]

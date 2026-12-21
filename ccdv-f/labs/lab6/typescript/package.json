@@ -1,0 +1,8 @@
+{
+  "name": "lab6-orders-server",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "tsc", "start": "node build/index.js" },
+  "dependencies": { "@modelcontextprotocol/server": "latest", "zod": "latest" },
+  "devDependencies": { "@types/node": "latest", "typescript": "latest" }
+}

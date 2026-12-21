@@ -1,0 +1,7 @@
+{
+  "name": "lab1-support-chat",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node supportChat.ts" },
+  "dependencies": { "@anthropic-ai/sdk": "latest", "zod": "^4.0.0" }
+}

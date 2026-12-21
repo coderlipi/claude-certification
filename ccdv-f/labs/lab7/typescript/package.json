@@ -1,0 +1,6 @@
+{
+  "name": "lab7-ts",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@anthropic-ai/sdk": "latest" }
+}

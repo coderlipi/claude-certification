@@ -1,0 +1,2 @@
+{ "name": "lab3-extraction", "type": "module", "private": true,
+  "dependencies": { "@anthropic-ai/sdk": "^1.22.0" } }

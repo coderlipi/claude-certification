@@ -1,0 +1,7 @@
+INVOICE 20417
+From: Bright Pencil Studio
+Bill to: Sam Rivera
+Date: 2026-11-03
+Items: 2 x Desk lamp at 30.00
+Total due: 60.00 USD
+Thanks for your business!

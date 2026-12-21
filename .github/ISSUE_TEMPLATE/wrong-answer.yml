@@ -1,0 +1,17 @@
+name: Wrong or unclear answer
+description: Report a problem
+labels: [bug]
+body:
+  - type: input
+    attributes:
+      label: Exam and file (for example ccao-f/mock-tests/exam-2.md, question 14)
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Source for the correction (official page and date)

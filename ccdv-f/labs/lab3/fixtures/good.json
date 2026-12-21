@@ -1,0 +1,22 @@
+[
+  {
+    "id": "msg_fixture_0301",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-opus-5-5",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"invoice_number\": \"20417\",\n  \"vendor\": \"Bright Pencil Studio\",\n  \"invoice_date\": \"2026-11-03\",\n  \"total\": 60.0,\n  \"currency\": \"USD\",\n  \"due_date\": null,\n  \"po_number\": null\n}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 410,
+      "output_tokens": 96,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+    }
+  }
+]

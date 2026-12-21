@@ -1,0 +1,10 @@
+diff --git a/src/refunds.py b/src/refunds.py
+index 3b1f2a0..9c4d7e1 100644
+--- a/src/refunds.py
++++ b/src/refunds.py
+@@ -10,6 +10,9 @@ def issue_refund(order_id, amount):
+-    order = find_order(order_id)
+-    if order is None:
+-        raise ValueError("unknown order")
++    order = find_order(order_id)
+     send_money(order["customer"], amount)

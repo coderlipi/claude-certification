@@ -1,0 +1,12 @@
+{"case":"tn1:judge","version":"v1","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":7}
+{"case":"tn2:judge","version":"v1","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn3:judge","version":"v1","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn4:judge","version":"v1","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn5:judge","version":"v1","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn6:judge","version":"v1","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn1:judge","version":"v2","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn2:judge","version":"v2","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn3:judge","version":"v2","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn4:judge","version":"v2","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn5:judge","version":"v2","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}
+{"case":"tn6:judge","version":"v2","model":"claude-haiku-5-5","request_id":null,"stop_reason":"end_turn","in":212,"out":38,"ms":0}

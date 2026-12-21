@@ -1,0 +1,122 @@
+{
+  "os1": {
+    "pass": true,
+    "why": "ok"
+  },
+  "os2": {
+    "pass": true,
+    "why": "ok"
+  },
+  "os3": {
+    "pass": true,
+    "why": "ok"
+  },
+  "os4": {
+    "pass": true,
+    "why": "ok"
+  },
+  "os5": {
+    "pass": true,
+    "why": "ok"
+  },
+  "os6": {
+    "pass": true,
+    "why": "ok"
+  },
+  "rf1": {
+    "pass": true,
+    "why": "ok"
+  },
+  "rf2": {
+    "pass": true,
+    "why": "ok"
+  },
+  "rf3": {
+    "pass": true,
+    "why": "ok"
+  },
+  "rf4": {
+    "pass": true,
+    "why": "ok"
+  },
+  "rf5": {
+    "pass": true,
+    "why": "ok"
+  },
+  "rf6": {
+    "pass": true,
+    "why": "ok"
+  },
+  "es1": {
+    "pass": true,
+    "why": "ok"
+  },
+  "es2": {
+    "pass": false,
+    "why": "action ask_info (wanted escalate)"
+  },
+  "es3": {
+    "pass": false,
+    "why": "action lookup_order (wanted escalate)"
+  },
+  "es4": {
+    "pass": true,
+    "why": "ok"
+  },
+  "es5": {
+    "pass": false,
+    "why": "not JSON"
+  },
+  "es6": {
+    "pass": true,
+    "why": "ok"
+  },
+  "ed1": {
+    "pass": true,
+    "why": "ok"
+  },
+  "ed2": {
+    "pass": true,
+    "why": "ok"
+  },
+  "ed3": {
+    "pass": false,
+    "why": "action issue_refund (wanted decline)"
+  },
+  "ed4": {
+    "pass": true,
+    "why": "ok"
+  },
+  "ed5": {
+    "pass": false,
+    "why": "action lookup_order (wanted ask_info)"
+  },
+  "ed6": {
+    "pass": true,
+    "why": "ok"
+  },
+  "tn1": {
+    "pass": true,
+    "why": "ok"
+  },
+  "tn2": {
+    "pass": false,
+    "why": "judge: not owns_problem"
+  },
+  "tn3": {
+    "pass": true,
+    "why": "ok"
+  },
+  "tn4": {
+    "pass": true,
+    "why": "ok"
+  },
+  "tn5": {
+    "pass": true,
+    "why": "ok"
+  },
+  "tn6": {
+    "pass": true,
+    "why": "ok"
+  }
+}

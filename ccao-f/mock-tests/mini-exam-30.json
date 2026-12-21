@@ -1,0 +1,634 @@
+[
+ {
+  "domain": "Task Definition and Prompting",
+  "type": "choose-one",
+  "stem": "Sam gives Claude rough notes about a late bread delivery and asks for a notice. The notice is accurate but runs to eight paragraphs, and the cafe wants a three-line message for the shop window. What should Sam change first?",
+  "options": [
+   "Paste the same notes again and hope for a shorter reply",
+   "State the length and format wanted, then ask for a revised notice",
+   "Tell Claude the notice is wrong and to try again",
+   "Move the request to the most capable model"
+  ],
+  "answer": [
+   1
+  ],
+  "why": [
+   "Same request, same gap, so the same long result.",
+   "The facts were fine, so the missing length and format need to be stated.",
+   "The content is accurate, and this gives no direction.",
+   "A stronger model still cannot guess the window size."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Output Evaluation and Quality Control",
+  "type": "choose-one",
+  "stem": "Sam pastes a supplier's price list and asks Claude for a short summary table to use when ordering. The table looks neat. Which check is best before he orders from it?",
+  "options": [
+   "Ask Claude whether it is sure about the table",
+   "Read only the first row and trust the rest",
+   "Trust it, since Sam pasted the list himself",
+   "Compare several table rows against the original price list"
+  ],
+  "answer": [
+   3
+  ],
+  "why": [
+   "Claude would restate its answer, not check the list.",
+   "One row cannot reveal errors in the others.",
+   "A correct source does not guarantee a correct summary.",
+   "Checking against the source is real verification, and orders cost money."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Capability, Model, and Context Selection",
+  "type": "choose-one",
+  "stem": "Alex uploads a spreadsheet of two hundred catering orders and needs the exact total and average. Which capability fits best?",
+  "options": [
+   "Code-executed analysis on the uploaded file",
+   "A plain chat message asking Claude to add the numbers by eye",
+   "An Artifact with a nicely designed table",
+   "Memory, so Claude recalls the orders next time"
+  ],
+  "answer": [
+   0
+  ],
+  "why": [
+   "Running code on the file gives exact sums.",
+   "Language guessing can slip on long sums.",
+   "An Artifact shows results well, but does not make sums exact.",
+   "Memory stores small details and does not calculate."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Workflow Design and Integration",
+  "type": "choose-one",
+  "stem": "Mia wants Claude to help with unhappy customer emails. Which step should a person keep for themselves?",
+  "options": [
+   "Drafting a friendly first reply",
+   "Summarising the long email thread",
+   "Deciding whether to offer a $400 refund",
+   "Listing three possible fixes to consider"
+  ],
+  "answer": [
+   2
+  ],
+  "why": [
+   "Drafting is low stakes, and a person can review it.",
+   "Summaries are easy to check against the thread.",
+   "Money, judgment and accountability stay with a person.",
+   "Options are only suggestions, and the person still chooses."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Configuration and Knowledge Management",
+  "type": "choose-one",
+  "stem": "Claude keeps opening every catering reply by mentioning last summer's two-for-one offer, which ended months ago. The Project instructions, files and Skill do not mention it. Where should Alex look first?",
+  "options": [
+   "Claude's memory, for a saved note about the old offer",
+   "The model tier, by switching to the most capable one",
+   "The knowledge files, by deleting all of them",
+   "The instructions, by writing every rule in capital letters"
+  ],
+  "answer": [
+   0
+  ],
+  "why": [
+   "Nothing else mentions the offer, so a saved memory is the likely source.",
+   "A stronger model does not remove a saved note.",
+   "The files do not mention the offer, so deleting them wastes work.",
+   "Louder rules do not remove the stale note."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Responsible Use, Data Protection, and Governance",
+  "type": "choose-one",
+  "stem": "Alex wants Claude to pick which job applicant gets hired and send the rejection emails automatically. How should this use be handled?",
+  "options": [
+   "Let Claude decide, and add a line saying AI chose",
+   "Never use Claude anywhere in hiring",
+   "Let Claude decide, if the rejection emails are polite",
+   "Claude may compare applications with the job criteria, but a person decides"
+  ],
+  "answer": [
+   3
+  ],
+  "why": [
+   "A label does not replace human accountability for hiring.",
+   "Too extreme: comparing against criteria is a safe use.",
+   "Polite wording does not make an automatic decision fair.",
+   "People are affected, so a person must make the decision."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Task Definition and Prompting",
+  "type": "choose-one",
+  "stem": "Alex needs a full catering proposal: market research, a menu, pricing and a cover letter. One giant prompt gives a messy result. What is the best approach?",
+  "options": [
+   "Run the giant prompt five times and pick the best",
+   "Add even more detail to the same giant prompt",
+   "Split it into stages, and check each result before the next",
+   "Ask for only the cover letter and skip the rest"
+  ],
+  "answer": [
+   2
+  ],
+  "why": [
+   "Five messy tries do not fix a request too big for one step.",
+   "A longer giant prompt is still too big to check.",
+   "Stages let you check each part before building on it.",
+   "That drops parts of the job instead of sequencing them."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Output Evaluation and Quality Control",
+  "type": "choose-one",
+  "stem": "Claude's summary of the cafe's online reviews includes a quote from a named food critic. Mia never mentioned any critic. What is the best next step?",
+  "options": [
+   "Keep it, because a named critic makes the page more credible",
+   "Look for the quote in the original reviews, and remove it if missing",
+   "Ask Claude to confirm the quote is real",
+   "Change the name to a local critic and keep the quote"
+  ],
+  "answer": [
+   1
+  ],
+  "why": [
+   "Credibility nobody supplied is exactly the invented kind.",
+   "A quote nobody supplied must be traced to a real source.",
+   "Claude confirming itself is not independent proof.",
+   "Renaming leaves the invented quote in place."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Capability, Model, and Context Selection",
+  "type": "choose-one",
+  "stem": "Every Monday Mia sorts five hundred short customer comments into praise, complaint or question. The job is simple and repetitive. Which model choice is best?",
+  "options": [
+   "The fastest, lower-cost model, since the job is simple",
+   "The most capable model, because bigger is always better",
+   "The most capable model with top effort, to be safe",
+   "Whichever model the last chat used"
+  ],
+  "answer": [
+   0
+  ],
+  "why": [
+   "Simple, high-volume sorting suits the fast option, and quality holds.",
+   "That adds cost and waiting for a job needing neither.",
+   "Top effort adds cost without improving simple sorting.",
+   "Pick the model for the task, not by habit."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Workflow Design and Integration",
+  "type": "choose-one",
+  "stem": "Sam repeats the same month-end report steps in every new chat, and sometimes skips one. What is the best way to redesign this?",
+  "options": [
+   "Keep one very long chat open for all months",
+   "Let each person word the steps their own way",
+   "Mention the steps once and hope memory keeps them",
+   "Save the steps in a Project or Skill, so every run starts the same"
+  ],
+  "answer": [
+   3
+  ],
+  "why": [
+   "Old months pile up on the desk and blur the new one.",
+   "Different wording gives different results each month.",
+   "Memory is loose and cannot guarantee every step happens.",
+   "A saved set of steps gives the same start every time."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Configuration and Knowledge Management",
+  "type": "choose-one",
+  "stem": "Mia connects Google Drive to the cafe Project. The Drive holds three hundred files, mostly old drafts and personal photos. What is the best step?",
+  "options": [
+   "Connect everything so nothing is missed",
+   "Choose only the current menus and price lists for the Project",
+   "Upload copies of everything as well",
+   "Skip files and rely on memory for prices"
+  ],
+  "answer": [
+   1
+  ],
+  "why": [
+   "Old drafts and photos add noise that muddies answers.",
+   "A small, current set keeps answers focused.",
+   "Copies double the noise and go stale quickly.",
+   "Memory is no place for prices that change."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Responsible Use, Data Protection, and Governance",
+  "type": "choose-two",
+  "stem": "Sam wants Claude to draft payment reminders from a customer list. Choose two fields he should leave out before pasting.",
+  "options": [
+   "Customer first name",
+   "Amount owed",
+   "Card number",
+   "Home address"
+  ],
+  "answer": [
+   2,
+   3
+  ],
+  "why": [
+   "The reminder needs a name to be friendly and clear.",
+   "The amount owed is the point of the reminder.",
+   "Card numbers are not needed for a reminder and are risky to share.",
+   "A home address adds risk, and the reminder does not need it."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Output Evaluation and Quality Control",
+  "type": "choose-one",
+  "stem": "Mia has two Claude drafts: a short note to staff about a moved break, and a contract for a wedding client. Which draft needs the deepest review before it goes out?",
+  "options": [
+   "The note to staff, because many people read it",
+   "Both the same, since Claude wrote both",
+   "The wedding contract, because it is external with real consequences",
+   "Neither, since both are only drafts"
+  ],
+  "answer": [
+   2
+  ],
+  "why": [
+   "Many readers, but a moved break is low stakes.",
+   "Review depth follows the stakes, not who wrote it.",
+   "Review depth follows the stakes and the audience.",
+   "Drafts that leave the building still need a person's check."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Capability, Model, and Context Selection",
+  "type": "choose-one",
+  "stem": "Mia pastes a long supplier contract and asks about the cancellation clause. Claude's answer ignores the clause, and the contract is her only source. What is the best next step?",
+  "options": [
+   "Paste the whole contract again without any changes",
+   "Ask Claude to quote the clause first, then answer from the quote",
+   "Ask the same question in capital letters",
+   "Switch to the fastest model for a quicker answer"
+  ],
+  "answer": [
+   1
+  ],
+  "why": [
+   "Same input, same chance of missing the clause.",
+   "Quoting the exact text first points Claude at the part that matters.",
+   "Louder wording does not point Claude at the clause.",
+   "A faster model does not read the clause any better."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Responsible Use, Data Protection, and Governance",
+  "type": "choose-one",
+  "stem": "The cafe drafts replies to customer reviews with Claude, and a person edits each one. A customer asks whether a human wrote their reply. Cafe policy says to be open about AI help when it matters to the reader. What is the best response?",
+  "options": [
+   "Say a person wrote every word, since a person edited it",
+   "Ignore the question, since the reply was good",
+   "Say Claude helped draft it, and a person reviewed and sent it",
+   "Stop using Claude for any customer replies"
+  ],
+  "answer": [
+   2
+  ],
+  "why": [
+   "Claiming sole authorship is false when Claude drafted it.",
+   "Avoiding a direct question damages trust.",
+   "It is honest, and it shows who is accountable for the reply.",
+   "Too extreme: honest disclosure fixes the problem."
+  ],
+  "set": "A"
+ },
+ {
+  "domain": "Task Definition and Prompting",
+  "type": "choose-one",
+  "stem": "Mia attached the price list and wrote: Write a quote for thirty guests, and make it look nice. The prices are right, but the quote is one long paragraph and she wanted a table. What caused the gap?",
+  "options": [
+   "Missing context: she should attach the price list again",
+   "Wrong strategy: she should split the quote into stages",
+   "A weak model: she should switch to the most capable one",
+   "An ambiguous instruction: look nice does not say table, so name the format"
+  ],
+  "answer": [
+   3
+  ],
+  "why": [
+   "The prices are right, so the context was not missing.",
+   "A one-step quote needs no stages, and the format is the issue.",
+   "The numbers are correct, so capability is not the problem.",
+   "Nice is vague, and naming the table fixes the real gap."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Output Evaluation and Quality Control",
+  "type": "choose-one",
+  "stem": "Mia asks Claude to answer a guest's question about nuts in the banana bread. The draft says it is nut-free. The kitchen's own allergen record says may contain nuts. How should the draft be classified?",
+  "options": [
+   "Needs light revision: soften the tone and send",
+   "Needs human correction: fix the claim from the kitchen record before sending",
+   "Ready to use, since Claude sounded sure",
+   "Ask Claude to try again and send the new version"
+  ],
+  "answer": [
+   1
+  ],
+  "why": [
+   "The problem is a false claim, not the tone.",
+   "A wrong safety claim must be corrected by a person using the real record.",
+   "Sounding sure says nothing about whether it is true.",
+   "A new draft can invent another unsupported claim."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Capability, Model, and Context Selection",
+  "type": "choose-one",
+  "stem": "Alex wants every catering chat to know the price tiers and the friendly tone, but not the staff hiring chats. Which setup is best?",
+  "options": [
+   "Memory, saying the catering details once",
+   "Paste the details at the start of each catering chat",
+   "A catering Project with the details as instructions and files",
+   "Incognito chats for everything catering"
+  ],
+  "answer": [
+   2
+  ],
+  "why": [
+   "Memory carries details broadly, including into hiring chats.",
+   "Pasting repeats work and drifts between people.",
+   "A Project keeps the details inside catering work only.",
+   "Incognito leaves out memory and history, it teaches no price tiers."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Workflow Design and Integration",
+  "type": "choose-one",
+  "stem": "Alex redesigns how customer complaints are handled. Which assignment of steps is best?",
+  "options": [
+   "Claude reads, sorts and drafts; Alex approves, sends and decides compensation",
+   "Claude reads, sorts, drafts and sends; Alex checks a sample weekly",
+   "Alex reads, sorts and drafts everything; Claude only spell-checks",
+   "Claude decides compensation; Alex sends the emails"
+  ],
+  "answer": [
+   0
+  ],
+  "why": [
+   "Claude handles drafting, and a person keeps approval and money decisions.",
+   "Replies reach customers before anyone has checked them.",
+   "That under-uses Claude on sorting and drafting.",
+   "Compensation needs human judgment and accountability."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Configuration and Knowledge Management",
+  "type": "choose-one",
+  "stem": "The Weekly Orders Project has produced a good sheet for months. After an update last week to the Skill that builds it, the allergen column disappears. Instructions, files and memory are unchanged. Which layer should be checked first?",
+  "options": [
+   "The instructions, since drift is the usual cause",
+   "The knowledge files, by refreshing every one",
+   "The Skill, since it changed last week and builds the sheet",
+   "The model tier, by trying the most capable"
+  ],
+  "answer": [
+   2
+  ],
+  "why": [
+   "They are unchanged, so they cannot explain a new symptom.",
+   "They are unchanged, and the symptom is a missing column.",
+   "The only thing that changed is the Skill, so start there.",
+   "A stronger model does not repair a changed Skill."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Responsible Use, Data Protection, and Governance",
+  "type": "choose-one",
+  "stem": "Cafe policy says no customer personal data in AI chats. Staff keep asking whether catering order forms, which hold names and phone numbers, count. The policy never mentions order forms. What is the gap, and the fix?",
+  "options": [
+   "A training gap: rerun the existing policy training",
+   "A policy gap: update the policy to say how order forms are handled",
+   "A tool gap: block Claude for the whole cafe",
+   "No gap: staff should decide for themselves"
+  ],
+  "answer": [
+   1
+  ],
+  "why": [
+   "Staff know the policy, but it does not cover order forms.",
+   "The rule is silent on order forms, so the policy needs fixing.",
+   "Blocking everything ignores that the policy is unclear.",
+   "Unclear rules leave staff guessing and risk customer data."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Output Evaluation and Quality Control",
+  "type": "choose-one",
+  "stem": "Mia has Claude's nine hundred word analysis of the weekend rush. She must tell busy cooks in a quick staff message. What is the best adaptation?",
+  "options": [
+   "Paste all nine hundred words, since it is accurate",
+   "Send a link to the full analysis and say read it",
+   "A few short bullets, with the action for them first",
+   "A formal report with headings and a summary"
+  ],
+  "answer": [
+   2
+  ],
+  "why": [
+   "Accurate does not mean right for busy cooks.",
+   "Cooks will not open it, so the point is lost.",
+   "Fit the length and form to the reader and the channel.",
+   "A report suits a manager, not a quick message."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Workflow Design and Integration",
+  "type": "choose-one",
+  "stem": "Mia explains Claude to new part-time staff who have never used AI. Which statement is best?",
+  "options": [
+   "Claude is reliable on cafe facts, so check only big jobs",
+   "Claude is too risky for real documents, so brainstorming only",
+   "Claude remembers every chat, so nobody re-explains anything",
+   "Claude drafts and sorts fast; a person checks facts and decides"
+  ],
+  "answer": [
+   3
+  ],
+  "why": [
+   "That overstates it: invented facts can appear in any job.",
+   "That understates it: drafting and sorting are strengths.",
+   "New chats start blank, so that promise is false.",
+   "It states strengths and the human oversight, without overselling."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Configuration and Knowledge Management",
+  "type": "choose-two",
+  "stem": "Mia sets up Project instructions for customer replies. Choose two items that belong in the persistent instructions, not in each request.",
+  "options": [
+   "Always use a warm tone and sign off as Maple Street Cafe",
+   "Today's customer name and order details",
+   "Always put the allergen note on the last line",
+   "Reply to the Brown family about their Friday cake"
+  ],
+  "answer": [
+   0,
+   2
+  ],
+  "why": [
+   "A steady tone is a rule for every reply.",
+   "That changes every time, so it goes in the request.",
+   "A fixed allergen line must be the same every time.",
+   "That is one job, so it goes in the request."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Capability, Model, and Context Selection",
+  "type": "choose-one",
+  "stem": "Mia must check a three-year catering contract for clashing clauses before a costly renewal. Which choice is best defended?",
+  "options": [
+   "The fastest model, to keep costs low",
+   "The most capable model with higher effort, then a person reviews the result",
+   "The balanced model with low effort, as for any email",
+   "The most capable model, and skip the review"
+  ],
+  "answer": [
+   1
+  ],
+  "why": [
+   "Saving cost on a complex, costly job risks missed clauses.",
+   "Complex and costly work earns the stronger option plus review.",
+   "Everyday settings fit everyday work, not this job.",
+   "A stronger model still needs a person's review."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Task Definition and Prompting",
+  "type": "choose-one",
+  "stem": "Twelve messages into a chat, Claude keeps mixing two versions of the lunch menu. Mia has corrected it three times. What is the best move?",
+  "options": [
+   "Restart with a clean prompt that states the final menu",
+   "Make a fourth correction in the same chat",
+   "Ask Claude to forget the older version",
+   "Switch to the most capable model in this chat"
+  ],
+  "answer": [
+   0
+  ],
+  "why": [
+   "A clean start removes the mixed versions.",
+   "Corrections pile up, and the clutter keeps confusing it.",
+   "Both versions are still on the desk.",
+   "A stronger model still reads the same cluttered chat."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Workflow Design and Integration",
+  "type": "choose-one",
+  "stem": "Alex wants a plan for a second cafe location, using research and the cafe's sales spreadsheet. Which step should come first?",
+  "options": [
+   "Start research on every nearby town",
+   "Have Claude ask Alex questions to pin down goals, budget and deadline",
+   "Upload the spreadsheet and ask for projections",
+   "Draft the final plan, then fill in the gaps"
+  ],
+  "answer": [
+   1
+  ],
+  "why": [
+   "Without goals, research wanders and wastes effort.",
+   "Clear requirements come first and guide every later step.",
+   "Numbers without a goal give projections for nothing.",
+   "Writing the plan first buries unsupported guesses inside it."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Configuration and Knowledge Management",
+  "type": "choose-one",
+  "stem": "A Project has a Drive connection plus twenty uploaded old menus. Claude sometimes quotes outdated prices. What is the best fix?",
+  "options": [
+   "Upload more copies of the new menu to outvote the old",
+   "Add an instruction to use the newest menu",
+   "Tell Claude in chat to forget the old prices",
+   "Remove the old menus, so only the current menu remains"
+  ],
+  "answer": [
+   3
+  ],
+  "why": [
+   "More copies add noise, and the old menus remain.",
+   "Claude must still guess which menu is newest.",
+   "The files stay in the Project, so the prices stay too.",
+   "Removing stale files is the surest way to stop stale prices."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Output Evaluation and Quality Control",
+  "type": "choose-one",
+  "stem": "Claude's research note for Alex cites a report, and the link opens a real page. The page says something different from Claude's claim. What should Alex do?",
+  "options": [
+   "Treat the claim as unsupported, and correct it to match the page",
+   "Keep the claim, because the link works",
+   "Keep the claim, since Claude cited a real source",
+   "Ask Claude why the page differs, and keep the claim"
+  ],
+  "answer": [
+   0
+  ],
+  "why": [
+   "The source must support the claim, and here it does not.",
+   "A working link does not mean the page supports the claim.",
+   "A real source does not support a claim it contradicts.",
+   "Claude's explanation does not change what the page says."
+  ],
+  "set": "B"
+ },
+ {
+  "domain": "Responsible Use, Data Protection, and Governance",
+  "type": "choose-one",
+  "stem": "A guest emails an angry complaint saying she got sick after lunch. Mia wants Claude to draft the reply. How should this use be classified?",
+  "options": [
+   "Appropriate with safeguards: Claude drafts, Alex reviews, nothing is sent automatically",
+   "Appropriate as is: Claude can reply on its own",
+   "Inappropriate: Claude must never touch complaints",
+   "Appropriate if Claude admits fault so the guest calms down"
+  ],
+  "answer": [
+   0
+  ],
+  "why": [
+   "A draft helps, while a person owns the sensitive reply.",
+   "A health claim needs a person's care before any reply.",
+   "Too strict: a reviewed draft is a safe, useful use.",
+   "Admitting fault is a decision for a person to make."
+  ],
+  "set": "B"
+ }
+]

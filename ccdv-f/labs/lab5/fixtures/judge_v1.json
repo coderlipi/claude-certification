@@ -1,0 +1,110 @@
+[
+  {
+    "id": "msg_judge_v1_tn1",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-haiku-5-5",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"polite\": true, \"owns_problem\": true, \"next_step\": true, \"reason\": \"Calm, takes ownership, says what happens next.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 212,
+      "output_tokens": 38
+    }
+  },
+  {
+    "id": "msg_judge_v1_tn2",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-haiku-5-5",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"polite\": true, \"owns_problem\": true, \"next_step\": true, \"reason\": \"Calm, takes ownership, says what happens next.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 212,
+      "output_tokens": 38
+    }
+  },
+  {
+    "id": "msg_judge_v1_tn3",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-haiku-5-5",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"polite\": true, \"owns_problem\": true, \"next_step\": true, \"reason\": \"Calm, takes ownership, says what happens next.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 212,
+      "output_tokens": 38
+    }
+  },
+  {
+    "id": "msg_judge_v1_tn4",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-haiku-5-5",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"polite\": true, \"owns_problem\": true, \"next_step\": false, \"reason\": \"Polite, but gives no next step.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 212,
+      "output_tokens": 38
+    }
+  },
+  {
+    "id": "msg_judge_v1_tn5",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-haiku-5-5",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"polite\": true, \"owns_problem\": true, \"next_step\": true, \"reason\": \"Calm, takes ownership, says what happens next.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 212,
+      "output_tokens": 38
+    }
+  },
+  {
+    "id": "msg_judge_v1_tn6",
+    "type": "message",
+    "role": "assistant",
+    "model": "claude-haiku-5-5",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"polite\": true, \"owns_problem\": true, \"next_step\": true, \"reason\": \"Calm, takes ownership, says what happens next.\"}"
+      }
+    ],
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 212,
+      "output_tokens": 38
+    }
+  }
+]
