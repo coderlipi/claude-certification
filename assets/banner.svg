@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient>
+<linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs>
+<rect width="1280" height="360" rx="20" fill="url(#g)"/>
+<circle cx="1120" cy="70" r="150" fill="#f59e0b" opacity=".07"/><circle cx="1220" cy="320" r="120" fill="#38bdf8" opacity=".07"/>
+<text x="70" y="110" fill="#f59e0b" font-size="22" font-weight="700" letter-spacing="4">CODERLIPI  ·  FREE STUDY KIT</text>
+<text x="70" y="190" fill="#fff" font-size="68" font-weight="800">Claude Certification</text>
+<rect x="70" y="208" width="190" height="6" rx="3" fill="url(#a)"/>
+<text x="70" y="262" fill="#cbd5e1" font-size="28">Labs, mock tests, exam tutorials and cheat sheets</text>
+<text x="70" y="304" fill="#94a3b8" font-size="22">CCAO-F  ·  CCDV-F  ·  CCAR-F  ·  CCAR-P  ·  CCDV-P</text>
+<g transform="translate(900,110)" fill="none" stroke="#f59e0b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="260" height="170" rx="14" stroke="#38bdf8"/><path d="M40 60h110M40 95h180M40 130h140" stroke="#cbd5e1"/><circle cx="215" cy="55" r="22" stroke="#f59e0b"/><path d="M205 56l8 8 14-16"/></g>
+</svg>
