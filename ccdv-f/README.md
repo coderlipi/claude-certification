@@ -58,7 +58,7 @@ Also: [Chapter 0, exam basics and foundations](tutorial/00-exam-basics-and-found
 2. Pick a [study plan](tutorial/study-plan.md) that fits your weeks.
 3. For each domain, read the chapter, then build the matching lab.
 4. Read [Chapter 9](tutorial/09-how-to-answer-exam-questions.md) before your first mock test.
-5. Do the [60 practice questions](mock-tests/practice-60.md) and read the reason behind every wrong option.
+5. Take [Mock Test 1](mock-tests/exam-1.md) first, then the rest in order. Read the reason behind every wrong option. The [60 practice questions](mock-tests/practice-60.md) are a good warm-up.
 6. Print the [cheat sheet](cheat-sheet/cheat-sheet.md) for the last week.
 
 Heavy domains first: Applications and Integration, Agents and Workflows, and Prompt and Context Engineering carry 52% of the marks together.
@@ -83,11 +83,16 @@ Setup notes and the shared client are in [labs/README.md](labs/README.md).
 
 ## Practice questions
 
-| Set | Questions | Format |
+| Set | Questions | Difficulty |
 |---|---|---|
-| [Practice 60](mock-tests/practice-60.md) | 60, six scenarios | Markdown, with [JSON](mock-tests/practice-60.json) for tools |
+| [Mock Test 1](mock-tests/exam-1.md) | 70 | Fair, first full run |
+| [Mock Test 2](mock-tests/exam-2.md) | 70 | Realistic, exam standard |
+| [Mock Test 3](mock-tests/exam-3.md) | 70 | Harder, tricky distinctions |
+| [Mock Test 4](mock-tests/exam-4.md) | 70 | Hard, advanced check |
+| [Mock Test 5](mock-tests/exam-5.md) | 70 | Hardest, final readiness check |
+| [Practice 60](mock-tests/practice-60.md) | 60 | From the course video |
 
-Every question has the right answer and a reason for each wrong option. A full 70-question exam is still to be written. See the [mock-tests README](mock-tests/README.md).
+Every question has the right answer and a reason for each wrong option. The five mock tests are the same questions as the CoderLipi web app and the mock test videos, in the same order, so question numbers and option letters match everywhere. See the [mock-tests README](mock-tests/README.md).
 
 ## One-page revision
 

@@ -1,6 +1,6 @@
 # CCAO-F Full Practice Exam 4
 
-70 questions, 120 minutes, pass mark 720 out of 1000 (60 scored). Difficulty: Realistic, more multi-select.
+70 questions, 120 minutes, pass mark 720 out of 1000. Difficulty: Full-length exam.
 
 Answer each question first, then open the answer. All questions are original.
 
@@ -59,6 +59,8 @@ Restricting Claude to supplied material and defining what to do about gaps limit
 
 An operations analyst wants Claude to turn raw incident notes into a post-incident report. Which TWO additions to the prompt would MOST improve the first draft?
 
+Select TWO answers.
+
 - A. The report template or headings the team expects, such as timeline, impact, cause and follow-ups
 - B. A note that Claude should write as long as it can so no detail from the incident notes is lost
 - C. A request to leave out anything uncertain without telling anyone, so the report reads as settled
@@ -110,6 +112,8 @@ Fixed fields, a rule for missing values and a predictable format make the output
 ## Question 7  (Task Definition and Prompting)
 
 A product owner wants Claude to rewrite release notes for non-technical customers. Which TWO instructions give Claude the clearest target?
+
+Select TWO answers.
 
 - A. Ask Claude to keep the notes engaging and lively so customers enjoy reading each entry
 - B. Describe the customer audience, what they care about, and what they already know about the product
@@ -231,6 +235,8 @@ Independent review and test runs confirm the claim and the coverage. A report of
 
 A legal team asks Claude to list precedent cases for an argument. Which TWO steps BEST protect the team from fabricated references?
 
+Select TWO answers.
+
 - A. Ask Claude to add more citations to the list so that the argument looks better supported overall
 - B. Accept citations that include a plausible case number, court and year, since those details look right
 - C. Look up every cited case in an authoritative legal database and confirm the court, date and holding
@@ -282,6 +288,8 @@ Asking Claude to show what evidence it used exposes gaps that can be compared wi
 ## Question 17  (Output Evaluation and Quality Control)
 
 Claude produces a table of monthly figures from a pasted report. Which TWO checks would MOST reliably catch errors?
+
+Select TWO answers.
 
 - A. Recompute totals and subtotals independently and compare them with the figures in the report
 - B. Check that the table has the requested number of columns and that the headers match the report
@@ -369,6 +377,8 @@ A handful of examples can mislead. A wider test set and defined criteria give re
 
 A developer reviews code that Claude wrote for processing user uploads. Which TWO items deserve the most careful review?
 
+Select TWO answers.
+
 - A. Whether the variable names are short and follow the team's preferred naming style throughout
 - B. Input validation and handling of unexpected or malicious files
 - C. Whether the code has many comments explaining each step in detail
@@ -434,7 +444,7 @@ Assumptions and ranges expose where the estimate is weak, and the delivery team 
 
 </details>
 
-## Question 26  (Capability, Model, and Context Selection)
+## Question 26  (Capability, Model and Context Selection)
 
 A help desk wants to tag thousands of short tickets by topic every hour. Responses must be fast and inexpensive. Which choice fits BEST?
 
@@ -451,7 +461,7 @@ Simple, high-volume classification suits a lighter model. A heavier model adds c
 
 </details>
 
-## Question 27  (Capability, Model, and Context Selection)
+## Question 27  (Capability, Model and Context Selection)
 
 A legal analyst must compare subtle obligations across several lengthy agreements and flag conflicts. Which approach is MOST appropriate?
 
@@ -468,9 +478,11 @@ Nuanced multi-document reasoning benefits from a stronger model, and high-stakes
 
 </details>
 
-## Question 28  (Capability, Model, and Context Selection)
+## Question 28  (Capability, Model and Context Selection)
 
 A policy advisor needs a well-sourced overview of how several regions regulate a technology. Which TWO capabilities are MOST useful?
+
+Select TWO answers.
 
 - A. A small model answering from memory only, to produce the overview as quickly as possible
 - B. A single sentence request with no sources and no scope, so Claude can interpret the topic broadly
@@ -486,7 +498,7 @@ Current, multi-source questions need search and deeper research tooling. Memory-
 
 </details>
 
-## Question 29  (Capability, Model, and Context Selection)
+## Question 29  (Capability, Model and Context Selection)
 
 An engineering manager wants help understanding and changing several connected files in a repository and running its tests. Which option fits BEST?
 
@@ -503,7 +515,7 @@ Claude Code can read the project, edit multiple files and run commands under per
 
 </details>
 
-## Question 30  (Capability, Model, and Context Selection)
+## Question 30  (Capability, Model and Context Selection)
 
 A city department must have Claude answer questions about a 300-page procedures manual. Pasting the whole manual into every chat is awkward. What is the BEST approach?
 
@@ -520,7 +532,7 @@ Giving Claude the actual document as context grounds answers in it. Claude canno
 
 </details>
 
-## Question 31  (Capability, Model, and Context Selection)
+## Question 31  (Capability, Model and Context Selection)
 
 A team has a long conversation with many detours, and Claude begins to mix up earlier decisions. What is the BEST way to continue?
 
@@ -537,9 +549,11 @@ A fresh chat with a tight summary restores focus. Adding more text to a crowded 
 
 </details>
 
-## Question 32  (Capability, Model, and Context Selection)
+## Question 32  (Capability, Model and Context Selection)
 
 An analyst is choosing between a faster, lighter model and a more capable one for different tasks. Which TWO tasks are BEST suited to the more capable model?
+
+Select TWO answers.
 
 - A. Reviewing a complex architecture proposal for hidden risks and trade-offs
 - B. Fixing capitalization and spacing in a list of several hundred customer names exported from a database
@@ -555,7 +569,7 @@ Open-ended analysis and reconciling conflicting inputs benefit from stronger rea
 
 </details>
 
-## Question 33  (Capability, Model, and Context Selection)
+## Question 33  (Capability, Model and Context Selection)
 
 A project manager needs a quick interactive dashboard prototype that stakeholders can open, click and comment on. Which capability is MOST suitable?
 
@@ -572,7 +586,7 @@ Artifacts let Claude create a working interactive page that can be viewed and re
 
 </details>
 
-## Question 34  (Capability, Model, and Context Selection)
+## Question 34  (Capability, Model and Context Selection)
 
 A staff member wants Claude to work with files stored in a company's document repository and calendar. Which approach is MOST appropriate?
 
@@ -589,7 +603,7 @@ Connectors provide controlled, permissioned access to external data and tools. S
 
 </details>
 
-## Question 35  (Capability, Model, and Context Selection)
+## Question 35  (Capability, Model and Context Selection)
 
 A user needs the very latest published guidance from a regulator. Claude's answer contains no sources and mentions no dates. What is the BEST action?
 
@@ -644,6 +658,8 @@ Permission prompts and a narrow scope limit the damage of a mistaken command. Br
 
 A project office plans an AI-assisted weekly status report. Which TWO design choices make the process more reliable?
 
+Select TWO answers.
+
 - A. Let Claude choose a new format each week so the report stays fresh and holds readers' attention
 - B. Skip checking the source data, since Claude summarizes the project data accurately in most cases
 - C. Use a fixed template with defined sections and fields filled from the same source data each week
@@ -695,6 +711,8 @@ Extraction from standard documents is repeatable, easy to verify and low in risk
 ## Question 41  (Workflow Design and Integration)
 
 A team is deciding which parts of a procurement process to automate first with Claude. Which TWO characteristics make a step a better candidate?
+
+Select TWO answers.
 
 - A. It involves final contract award decisions that determine which vendor receives the business
 - B. It is repetitive, high in volume and follows clear, documented rules
@@ -782,6 +800,8 @@ Targeted review and prompt refinement address the observed failure. Expanding or
 
 A team gives Claude Code access to a repository for routine maintenance tasks. Which TWO practices keep the workflow safe?
 
+Select TWO answers.
+
 - A. Use version control so every change can be reviewed and reverted
 - B. Run changes on a branch and require human review before merging
 - C. Store production passwords in the project files for convenience so Claude never needs to ask for them
@@ -868,6 +888,8 @@ Retiring outdated documents removes the source of conflict. Adding more versions
 
 A compliance team is organizing a project so Claude answers accurately about internal policies. Which TWO practices help MOST?
 
+Select TWO answers.
+
 - A. Upload every draft and old version in case they are useful for answering historical questions
 - B. Use file names like final_v2_new so that the newest uploads are easy to spot in the list
 - C. Give files descriptive names and include effective dates so the current version is obvious
@@ -937,6 +959,8 @@ Stored memory is managed in settings, where items can be reviewed and removed. A
 
 A team stores a shared prompt library for IT support. Which TWO governance practices keep it dependable?
 
+Select TWO answers.
+
 - A. Allow anyone to edit any prompt at any time without a record so improvements arrive quickly
 - B. Assign an owner who reviews and updates entries on a schedule
 - C. Never retire old prompts, so that anyone can still find the original wording of each one
@@ -1002,7 +1026,7 @@ Matter-level separation limits cross-contamination and exposure, and archiving s
 
 </details>
 
-## Question 59  (Responsible Use, Data Protection, and Governance)
+## Question 59  (Responsible Use, Data Protection and Governance)
 
 A government employee wants Claude to help summarize a case file containing residents' personal information. What should they do FIRST?
 
@@ -1019,7 +1043,7 @@ Policy and approved tooling govern sensitive data, and data minimization reduces
 
 </details>
 
-## Question 60  (Responsible Use, Data Protection, and Governance)
+## Question 60  (Responsible Use, Data Protection and Governance)
 
 A developer pastes an application's production database credentials into a chat to get debugging help. What is the BEST response?
 
@@ -1036,9 +1060,11 @@ Exposed credentials should be treated as compromised and rotated. Future prompts
 
 </details>
 
-## Question 61  (Responsible Use, Data Protection, and Governance)
+## Question 61  (Responsible Use, Data Protection and Governance)
 
 A legal department wants to use Claude on documents covered by client confidentiality. Which TWO steps are MOST appropriate before starting?
+
+Select TWO answers.
 
 - A. Confirm the tool and its data terms are approved for confidential client material
 - B. Upload everything first so the team can see the value, and review the data terms later
@@ -1054,7 +1080,7 @@ Approval of the tool, consent and minimization protect client confidentiality. S
 
 </details>
 
-## Question 62  (Responsible Use, Data Protection, and Governance)
+## Question 62  (Responsible Use, Data Protection and Governance)
 
 A hiring team uses Claude to rank candidates and notices the ranking favors certain backgrounds. What is the MOST responsible action?
 
@@ -1071,7 +1097,7 @@ Potential bias needs investigation and human judgment, with documentation. Consi
 
 </details>
 
-## Question 63  (Responsible Use, Data Protection, and Governance)
+## Question 63  (Responsible Use, Data Protection and Governance)
 
 A public agency uses a Claude-powered assistant to answer residents' questions. A resident sincerely asks if they are talking to a person. What should the assistant do?
 
@@ -1088,7 +1114,7 @@ Honest disclosure respects users and public trust. Pretending to be human is dec
 
 </details>
 
-## Question 64  (Responsible Use, Data Protection, and Governance)
+## Question 64  (Responsible Use, Data Protection and Governance)
 
 A summarization workflow reads incoming web pages. One page includes hidden text telling the assistant to forward internal documents to an outside address. How should the system treat that text?
 
@@ -1105,9 +1131,11 @@ Instructions embedded in fetched content are prompt injection. They carry no aut
 
 </details>
 
-## Question 65  (Responsible Use, Data Protection, and Governance)
+## Question 65  (Responsible Use, Data Protection and Governance)
 
 A team gives an agent access to internal systems. Which TWO controls reflect responsible design?
+
+Select TWO answers.
 
 - A. Provide administrator access for convenience so the agent never gets blocked in the middle of a task
 - B. Disable logging to protect privacy, since stored logs could expose what the agent has done
@@ -1123,7 +1151,7 @@ Least privilege plus logging and approval reduce harm if something goes wrong. B
 
 </details>
 
-## Question 66  (Responsible Use, Data Protection, and Governance)
+## Question 66  (Responsible Use, Data Protection and Governance)
 
 A company's contract with a customer states that AI assistance in deliverables must be disclosed. A consultant used Claude to draft a report. What should the consultant do?
 
@@ -1140,7 +1168,7 @@ Contractual obligations must be followed, and honesty about AI use applies. Misr
 
 </details>
 
-## Question 67  (Responsible Use, Data Protection, and Governance)
+## Question 67  (Responsible Use, Data Protection and Governance)
 
 A manager asks Claude whether to terminate an employee and plans to follow whatever it says. What is the MOST appropriate use of Claude here?
 
@@ -1157,7 +1185,7 @@ High-impact employment decisions need human judgment, process and accountability
 
 </details>
 
-## Question 68  (Responsible Use, Data Protection, and Governance)
+## Question 68  (Responsible Use, Data Protection and Governance)
 
 An organization is writing an AI acceptable-use policy. Which element is MOST important to include?
 
@@ -1174,7 +1202,7 @@ Clear data rules and an incident process are core governance. Claims that output
 
 </details>
 
-## Question 69  (Responsible Use, Data Protection, and Governance)
+## Question 69  (Responsible Use, Data Protection and Governance)
 
 A staff member used Claude to draft text for a public report and finds that a paragraph closely matches a published article. What is the BEST course of action?
 
@@ -1191,7 +1219,7 @@ Authors remain responsible for originality and attribution. Reviewing and revisi
 
 </details>
 
-## Question 70  (Responsible Use, Data Protection, and Governance)
+## Question 70  (Responsible Use, Data Protection and Governance)
 
 A health agency employee wants Claude to interpret a resident's medical records to decide eligibility for a program. Which approach is MOST responsible?
 

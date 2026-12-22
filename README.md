@@ -10,7 +10,7 @@
 
 ![Exams covered](https://img.shields.io/badge/exams-5-blue)
 ![Ready now](https://img.shields.io/badge/ready%20now-CCAO--F%20%7C%20CCDV--F-brightgreen)
-![Mock questions](https://img.shields.io/badge/mock%20questions-510-orange)
+![Mock questions](https://img.shields.io/badge/mock%20questions-860-orange)
 ![Content](https://img.shields.io/badge/content-original-lightgrey)
 
 </div>
@@ -25,7 +25,7 @@
 |---|---|
 | Pass the **Associate** exam (no code) | [ccao-f](ccao-f/README.md) |
 | Pass the **Developer Foundations** exam (code, API, agents) | [ccdv-f](ccdv-f/README.md) |
-| Test yourself right now | [CCAO-F mini exam, 30 questions](ccao-f/mock-tests/mini-exam-30.md) or [CCDV-F practice, 60 questions](ccdv-f/mock-tests/practice-60.md) |
+| Test yourself right now | [CCAO-F mini exam, 30 questions](ccao-f/mock-tests/mini-exam-30.md) or [CCDV-F Mock Test 1, 70 questions](ccdv-f/mock-tests/exam-1.md) |
 | Revise the night before | [CCAO-F cheat sheet](ccao-f/cheat-sheet/cheat-sheet.md) · [CCDV-F cheat sheet](ccdv-f/cheat-sheet/cheat-sheet.md) |
 | Watch the full video course | [CCDV-F full course on YouTube](https://www.youtube.com/watch?v=q7AYqEiq0jI) |
 
@@ -36,7 +36,7 @@
 | Certification | Code | Level | Fee (USD) | Languages | Our folder | Status |
 |---|---|---|---|---|---|---|
 | Claude Certified Associate: Foundations | **CCAO-F** | Foundations | $99 | English, Japanese | [ccao-f](ccao-f) | Ready: 6 labs, 6 full mock exams, mini exam, 8 tutorial chapters |
-| Claude Certified Developer: Foundations | **CCDV-F** | Foundations | $125 | English, Japanese | [ccdv-f](ccdv-f) | Ready: 8 labs, 60-question practice set, 10 tutorial chapters |
+| Claude Certified Developer: Foundations | **CCDV-F** | Foundations | $125 | English, Japanese | [ccdv-f](ccdv-f) | Ready: 8 labs, 5 full mock tests, 60-question practice set, 10 tutorial chapters |
 | Claude Certified Architect: Foundations | **CCAR-F** | Foundations | $125 | English, Japanese | [ccar-f](ccar-f) | Planned |
 | Claude Certified Developer: Professional | **CCDV-P** | Professional | $175 | English, Japanese | [ccdv-p](ccdv-p) | Planned |
 | Claude Certified Architect: Professional | **CCAR-P** | Professional | $175 | English, Japanese | [ccar-p](ccar-p) | Planned |
@@ -74,7 +74,7 @@ Every exam folder has the same five parts, so once you know one you know them al
 | | CCAO-F | CCDV-F |
 |---|---|---|
 | Labs | 6 | 8 (plus a setup lab) |
-| Practice questions | 450 (6 exams of 70, plus a 30-question mini exam) | 60 |
+| Practice questions | 450 (6 exams of 70, plus a 30-question mini exam) | 410 (5 mock tests of 70, plus a 60-question set) |
 | Tutorial chapters | 8 and a study plan | 10 and a study plan |
 | Domains | 6 | 8 |
 

@@ -385,7 +385,7 @@
   "why": "Assumptions and ranges expose where the estimate is weak, and the delivery team can verify them. A single number hides uncertainty."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-one",
   "stem": "A help desk wants to tag thousands of short tickets by topic every hour. Responses must be fast and inexpensive. Which choice fits BEST?",
   "options": [
@@ -400,7 +400,7 @@
   "why": "Simple, high-volume classification suits a lighter model. A heavier model adds cost and delay without much benefit."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-one",
   "stem": "A legal analyst must compare subtle obligations across several lengthy agreements and flag conflicts. Which approach is MOST appropriate?",
   "options": [
@@ -415,7 +415,7 @@
   "why": "Nuanced multi-document reasoning benefits from a stronger model, and high-stakes legal work still needs expert review."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-two",
   "stem": "A policy advisor needs a well-sourced overview of how several regions regulate a technology. Which TWO capabilities are MOST useful?",
   "options": [
@@ -432,7 +432,7 @@
   "why": "Current, multi-source questions need search and deeper research tooling. Memory-only answers may be outdated and an image tool is irrelevant."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-one",
   "stem": "An engineering manager wants help understanding and changing several connected files in a repository and running its tests. Which option fits BEST?",
   "options": [
@@ -447,7 +447,7 @@
   "why": "Claude Code can read the project, edit multiple files and run commands under permissions, which suits multi-file work. Single-file pasting loses context."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-one",
   "stem": "A city department must have Claude answer questions about a 300-page procedures manual. Pasting the whole manual into every chat is awkward. What is the BEST approach?",
   "options": [
@@ -462,7 +462,7 @@
   "why": "Giving Claude the actual document as context grounds answers in it. Claude cannot recall private documents it has never been given."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-one",
   "stem": "A team has a long conversation with many detours, and Claude begins to mix up earlier decisions. What is the BEST way to continue?",
   "options": [
@@ -477,7 +477,7 @@
   "why": "A fresh chat with a tight summary restores focus. Adding more text to a crowded context makes confusion worse."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-two",
   "stem": "An analyst is choosing between a faster, lighter model and a more capable one for different tasks. Which TWO tasks are BEST suited to the more capable model?",
   "options": [
@@ -494,7 +494,7 @@
   "why": "Open-ended analysis and reconciling conflicting inputs benefit from stronger reasoning. Mechanical or simple tasks do not need it."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-one",
   "stem": "A project manager needs a quick interactive dashboard prototype that stakeholders can open, click and comment on. Which capability is MOST suitable?",
   "options": [
@@ -509,7 +509,7 @@
   "why": "Artifacts let Claude create a working interactive page that can be viewed and refined. A text description cannot be clicked through."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-one",
   "stem": "A staff member wants Claude to work with files stored in a company's document repository and calendar. Which approach is MOST appropriate?",
   "options": [
@@ -524,7 +524,7 @@
   "why": "Connectors provide controlled, permissioned access to external data and tools. Sharing credentials or disabling controls is unsafe."
  },
  {
-  "domain": "Capability, Model, and Context Selection",
+  "domain": "Capability, Model and Context Selection",
   "type": "choose-one",
   "stem": "A user needs the very latest published guidance from a regulator. Claude's answer contains no sources and mentions no dates. What is the BEST action?",
   "options": [
@@ -894,7 +894,7 @@
   "why": "Matter-level separation limits cross-contamination and exposure, and archiving supports lifecycle control."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "A government employee wants Claude to help summarize a case file containing residents' personal information. What should they do FIRST?",
   "options": [
@@ -909,7 +909,7 @@
   "why": "Policy and approved tooling govern sensitive data, and data minimization reduces exposure. Urgency does not override rules."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "A developer pastes an application's production database credentials into a chat to get debugging help. What is the BEST response?",
   "options": [
@@ -924,7 +924,7 @@
   "why": "Exposed credentials should be treated as compromised and rotated. Future prompts should use placeholders or test values."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-two",
   "stem": "A legal department wants to use Claude on documents covered by client confidentiality. Which TWO steps are MOST appropriate before starting?",
   "options": [
@@ -941,7 +941,7 @@
   "why": "Approval of the tool, consent and minimization protect client confidentiality. Skipping review, ignoring duties or using personal accounts creates exposure."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "A hiring team uses Claude to rank candidates and notices the ranking favors certain backgrounds. What is the MOST responsible action?",
   "options": [
@@ -956,7 +956,7 @@
   "why": "Potential bias needs investigation and human judgment, with documentation. Consistency alone does not make a result fair."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "A public agency uses a Claude-powered assistant to answer residents' questions. A resident sincerely asks if they are talking to a person. What should the assistant do?",
   "options": [
@@ -971,7 +971,7 @@
   "why": "Honest disclosure respects users and public trust. Pretending to be human is deceptive."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "A summarization workflow reads incoming web pages. One page includes hidden text telling the assistant to forward internal documents to an outside address. How should the system treat that text?",
   "options": [
@@ -986,7 +986,7 @@
   "why": "Instructions embedded in fetched content are prompt injection. They carry no authority, and the attempt should be reported."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-two",
   "stem": "A team gives an agent access to internal systems. Which TWO controls reflect responsible design?",
   "options": [
@@ -1003,7 +1003,7 @@
   "why": "Least privilege plus logging and approval reduce harm if something goes wrong. Broad access, no logs and shared logins weaken accountability."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "A company's contract with a customer states that AI assistance in deliverables must be disclosed. A consultant used Claude to draft a report. What should the consultant do?",
   "options": [
@@ -1018,7 +1018,7 @@
   "why": "Contractual obligations must be followed, and honesty about AI use applies. Misrepresenting authorship is a breach of trust."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "A manager asks Claude whether to terminate an employee and plans to follow whatever it says. What is the MOST appropriate use of Claude here?",
   "options": [
@@ -1033,7 +1033,7 @@
   "why": "High-impact employment decisions need human judgment, process and accountability. Claude can support preparation but not decide."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "An organization is writing an AI acceptable-use policy. Which element is MOST important to include?",
   "options": [
@@ -1048,7 +1048,7 @@
   "why": "Clear data rules and an incident process are core governance. Claims that output is always correct are false."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "A staff member used Claude to draft text for a public report and finds that a paragraph closely matches a published article. What is the BEST course of action?",
   "options": [
@@ -1063,7 +1063,7 @@
   "why": "Authors remain responsible for originality and attribution. Reviewing and revising protects against plagiarism."
  },
  {
-  "domain": "Responsible Use, Data Protection, and Governance",
+  "domain": "Responsible Use, Data Protection and Governance",
   "type": "choose-one",
   "stem": "A health agency employee wants Claude to interpret a resident's medical records to decide eligibility for a program. Which approach is MOST responsible?",
   "options": [
