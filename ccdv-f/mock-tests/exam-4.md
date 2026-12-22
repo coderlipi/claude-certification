@@ -667,7 +667,7 @@ Retirements are scheduled, so the right response is to evaluate the replacement 
 
 ## Question 39  (Model Selection and Optimization)
 
-A product team debates enabling extended thinking for two features: rewriting a sentence in a friendlier tone, and planning a multi-constraint delivery schedule. What is the best recommendation?
+A product team debates enabling deeper reasoning (extended thinking or a high effort setting) for two features: rewriting a sentence in a friendlier tone, and planning a multi-constraint delivery schedule. What is the best recommendation?
 
 - A. Enable it for both, because more thinking always improves quality and the extra cost is small, so there is no reason to decide feature by feature
 - B. Enable it for the rewrite only, because style is subtle and scheduling is a simple mechanical process
@@ -928,18 +928,18 @@ Large tool lists cost tokens and make selection harder, so scoping the toolset t
 
 ## Question 54  (Tools and MCP)
 
-Alex's pipeline needs every response to be an invoice object with fixed fields, and prompt-based JSON occasionally fails. He defines an extract_invoice tool with a JSON schema. How should he make the model use it every time?
+Alex's pipeline needs every response to be an invoice object with fixed fields, and prompt-based JSON occasionally fails. He defines an extract_invoice tool with a JSON schema. How should he get schema-valid output every time?
 
-- A. Set tool_choice to require that specific tool, so the response is a call to it with arguments matching the schema
+- A. Turn on strict mode for the tool, or use structured outputs, so that the arguments are guaranteed to match the schema
 - B. Describe the tool in the system prompt in detail, and trust the model to call it for every invoice
-- C. Leave tool_choice on automatic and retry the call whenever the model answers in plain text instead
+- C. Leave the tool unconstrained and retry the call whenever the model answers in plain text instead
 - D. Set tool_choice to none, and ask for the tool's JSON in the reply text so that no tool call is needed, and parse it afterwards
 
 <details><summary>Answer</summary>
 
 **A**
 
-Forcing a named tool makes the output a schema-shaped tool call rather than free text, which is far easier to parse reliably. Automatic mode lets the model decide, so a retry loop only works around the lack of a guarantee.
+Strict tool use and structured outputs constrain the result to the schema, so it is far easier to parse reliably. Some models also allow forcing a named tool, but newer ones do not. An unconstrained tool with a retry loop only works around the lack of a guarantee.
 
 </details>
 

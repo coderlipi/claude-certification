@@ -654,7 +654,7 @@ A support team wants to label incoming messages as billing, bug, or feature requ
 
 - A. The most capable tier by default, because accuracy always rises with model size so smaller tiers are never worth testing
 - B. A custom fine-tuned model, because prompting alone cannot produce consistent labels and training is required for classification
-- C. A large tier with extended thinking on every message, since long reasoning is needed even for short label decisions
+- C. A large tier with maximum reasoning effort on every message, since long reasoning is needed even for short label decisions
 - D. A smaller, faster tier, validated on a labelled sample, because simple classification often does not need maximum capability
 
 <details><summary>Answer</summary>
@@ -703,7 +703,7 @@ A cascade or router lets most traffic use cheaper models while hard cases get mo
 
 A voice assistant must begin speaking within about a second. Current replies take eight seconds to appear because the app waits for the full answer from a large model with long outputs. Which combination of changes helps most?
 
-- A. Turn on a large extended thinking budget so that the model answers more accurately the first time
+- A. Turn on the highest reasoning effort so that the model answers more accurately the first time
 - B. Split the reply into several sequential calls and wait for all of them before playing any audio
 - C. Increase max_tokens so that the model can finish its thought without being interrupted at the end
 - D. Stream the reply so speech can start early, use a faster tier, and ask for concise answers
@@ -712,7 +712,7 @@ A voice assistant must begin speaking within about a second. Current replies tak
 
 **D**
 
-Time to first output is what users notice, and streaming, a faster model and shorter replies all attack it directly. Extra thinking and larger output limits add delay, and waiting for several sequential calls only lengthens the silence before audio can start.
+Time to first output is what users notice, and streaming, a faster model and shorter replies all attack it directly. Extra reasoning and larger output limits add delay, and waiting for several sequential calls only lengthens the silence before audio can start.
 
 </details>
 
@@ -962,21 +962,21 @@ Returning an informative error lets the model adapt or explain the failure hones
 
 ## Question 56  (Tools and MCP)
 
-An app lets Claude pick a tool, but an arithmetic helper is always skipped even when needed. Which TWO API-level considerations are relevant to tool choice control?
+An app lets Claude pick a tool, but an arithmetic helper is always skipped even when needed. Which TWO considerations are relevant to controlling when and which tool the model uses?
 
 Select TWO answers.
 
 - A. Tool choice is fixed by the SDK and cannot be influenced by your request configuration
-- B. Forcing a specific tool is not supported, so the only lever available is rewording the user question
+- B. The only lever available is rewording the user question, because tool definitions have no influence on selection
 - C. Tool choice only applies to streaming requests and is ignored in ordinary calls
-- D. You can allow the model to decide on its own whether to use any tool for the request
-- E. You can require that some tool be used, or force a specific named tool, when the workflow needs it
+- D. You can leave selection automatic, so the model decides on its own whether any tool is needed for the request
+- E. You can shape selection through each tool's name, description and input schema, stating clearly when to use it and when not to
 
 <details><summary>Answer</summary>
 
 **D, E**
 
-Tool choice settings let you leave selection automatic or require or specify a tool when your flow depends on it. It is a request-level setting that applies to ordinary and streaming calls alike, not something only wording can influence.
+Selection can be left automatic, and it is guided by how each tool is named, described and specified, so a skipped helper usually needs a clearer description of when to use it. Neither depends on the SDK or on streaming, and it is not something only rewording the question can influence.
 
 </details>
 

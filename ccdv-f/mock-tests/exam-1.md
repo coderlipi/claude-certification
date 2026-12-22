@@ -119,7 +119,7 @@ Sam ports a chatbot from another provider. His messages array starts with {"role
 
 **C**
 
-In the Messages API, system instructions go in their own top-level parameter, while the messages array alternates user and assistant turns. Other role names are not valid there, and a metadata field is for tracking information rather than for instructions the model reads.
+In the Messages API, system instructions go in their own top-level parameter, while the messages array alternates user and assistant turns. A metadata field is for tracking information rather than for instructions the model reads.
 
 </details>
 
@@ -204,7 +204,7 @@ Users can press Stop in a chat interface. Maria notices that the server keeps ge
 
 **A**
 
-With streaming, the client can close the connection and stop generation, which saves time and output tokens. Hiding the text while the stream continues still pays for the whole answer, and a small max_tokens would cut off answers that users want to read.
+With streaming, the client can close the connection and stop generation, so the server stops working on an answer nobody will read. Hiding the text while the stream continues still pays for the whole answer, and a small max_tokens would cut off answers that users want to read.
 
 </details>
 
@@ -701,12 +701,12 @@ A large repeated prefix is exactly what caching is for, because reused input is 
 
 ## Question 41  (Model Selection and Optimization)
 
-After enabling extended thinking on every feature, Alex finds that simple FAQ replies became slower and costlier with no quality gain, while a contract-comparison feature improved clearly. What is the best lesson to apply?
+After turning on deeper reasoning (extended thinking or a high effort setting) on every feature, Alex finds that simple FAQ replies became slower and costlier with no quality gain, while a contract-comparison feature improved clearly. What is the best lesson to apply?
 
-- A. Keep it on everywhere, since more reasoning can only help
-- B. Enable extended thinking only for tasks that benefit from deeper reasoning, and confirm the gain with measurements
-- C. Turn it off everywhere, since it never improves any task
-- D. Enable it only on the features with the longest answers, since those have the most room to benefit
+- A. Keep deeper reasoning on everywhere, since more reasoning can only help
+- B. Use deeper reasoning only for tasks that benefit from it, and confirm the gain with measurements
+- C. Turn deeper reasoning off everywhere, since it never improves any task
+- D. Use it only on the features with the longest answers, since those have the most room to benefit
 
 <details><summary>Answer</summary>
 
@@ -915,14 +915,14 @@ Chen needs every response to arrive as a JSON object matching a fixed schema and
 
 - A. Ask politely in the prompt for JSON only and lower the temperature
 - B. Ask for JSON inside a markdown code fence and strip the fence in your own code
-- C. Define a tool whose input schema is the desired structure and require the model to call it using tool choice
+- C. Define a strict tool whose input schema is the desired structure, and have the model return its answer by calling it
 - D. Add three example JSON objects to the prompt and parse the reply with a lenient JSON parser
 
 <details><summary>Answer</summary>
 
 **C**
 
-Forcing a call to a tool with a schema makes the arguments the structured output, so no prose can sneak in. Polite requests, code fences, examples and lenient parsing all rely on the model's phrasing rather than on a constraint.
+A strict tool with a schema makes the arguments the structured output, so the schema constrains the reply and no prose can sneak in. Structured outputs give the same guarantee without a tool. Newer models do not allow forcing a call with tool choice. Polite requests, code fences, examples and lenient parsing all rely on the model's phrasing rather than on a constraint.
 
 </details>
 
