@@ -533,7 +533,7 @@ Clear structure with delimiters lets the model tell instructions from data. Capi
 
 Sam's app needs a JSON object only, but Claude often opens with "Sure! Here is the JSON:" and breaks the parser. Which technique most directly fixes this?
 
-- A. Define a tool whose input schema matches the JSON and require the model to call it, then read the arguments
+- A. Use structured outputs: send the JSON schema with the request, so the reply must follow it
 - B. Ask politely at the end of the prompt for no introduction
 - C. Lower max_tokens so the reply has no room for an introduction
 - D. Add a pattern to the parser that deletes the first line of every reply, whatever the model happens to write there
@@ -542,7 +542,7 @@ Sam's app needs a JSON object only, but Claude often opens with "Sure! Here is t
 
 **A**
 
-Forcing a tool call with an input schema returns the fields as structured data, so there is no chatty preamble to strip. Politeness in the prompt is only a request, and cutting max_tokens would truncate the JSON itself.
+Structured outputs constrain the reply to your schema, so there is no chatty opening to strip. A polite request can be ignored, and cutting max_tokens would cut off the JSON itself.
 
 </details>
 
@@ -704,18 +704,18 @@ Prompting is the fastest and cheapest way to steer tone and format, and it needs
 
 ## Question 41  (Model Selection and Optimization)
 
-Sam enabled a large reasoning budget for every request in a feature that mostly classifies short messages. Quality did not change, but latency and cost rose. What is the most sensible action?
+Sam set a high effort level for every request in a feature that mostly classifies short messages. Quality did not change, but latency and cost rose. What is the most sensible action?
 
-- A. Raise the reasoning budget further to see whether quality finally improves
-- B. Move the feature to a larger tier so the reasoning budget can be raised
-- C. Switch off extra reasoning on the simple path and keep it only where it helps
-- D. Keep the setting, because more reasoning cannot hurt the result
+- A. Raise the effort level further to see whether quality finally improves
+- B. Move the feature to a larger tier so that a higher effort pays off
+- C. Lower the effort on the simple path and keep it high only where it helps
+- D. Keep the setting, because more thinking cannot hurt the result
 
 <details><summary>Answer</summary>
 
 **C**
 
-Extra reasoning costs time and tokens and pays off only on tasks that need multi-step thought. Measuring no quality gain on simple classification is the signal to remove it there.
+Extra thinking costs time and tokens and pays off only on tasks that need several steps. No measured gain on simple classification is the signal to lower it there.
 
 </details>
 
@@ -780,13 +780,13 @@ Select TWO answers.
 - B. Claude learns from each prompt it receives, so the second answer reflects the first
 - C. The API caches the first reply and returns a reworded copy on the second call
 - D. Each request is served by a different copy of the model whose weights drift slightly
-- E. A temperature above zero increases how much sampling can vary between runs
+- E. The wording can differ on each run, so a test should grade the meaning, not the exact text
 
 <details><summary>Answer</summary>
 
 **A, E**
 
-Generation samples tokens from a distribution, and temperature controls how spread out that sampling is. The model does not learn from calls, the API does not reword cached replies, and there are no drifting copies, so exact-match checks need a more tolerant grader.
+Generation samples tokens from a distribution, so two valid replies can be worded differently. The model does not learn from calls, the API does not reword cached replies and there are no drifting copies, so grade meaning or structure instead of exact strings.
 
 </details>
 
